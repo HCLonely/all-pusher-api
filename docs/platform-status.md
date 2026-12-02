@@ -2,7 +2,7 @@
 
 当前版本：`1.6.0`
 
-测试时间（UTC）：2026-11-15T17:57:30.489Z
+测试时间（UTC）：2026-12-02T09:21:42.745Z
 
 本页由 `test/all-push-api.js` 自动生成，展示本次测试结果。
 
@@ -27,7 +27,7 @@
 | [NotifyX](./services#notifyx) | ✅️成功 |
 | [Ntfy](./services#ntfy) | ✅️成功 |
 | [Push](./services#push) | ✅️成功 |
-| [Pushback](./services#pushback) | ✅️成功 |
+| [Pushback](./services#pushback) | ❌️失败 |
 | [PushBullet](./services#pushbullet) | ⚠️无法测试 |
 | [PushDeer](./services#pushdeer) | ✅️成功 |
 | [PushMe](./services#pushme) | ✅️成功 |
